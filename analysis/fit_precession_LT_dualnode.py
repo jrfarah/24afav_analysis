@@ -100,11 +100,11 @@ def r_LT(t_s, T_ms):
 
 
 # ---------- log-prob ----------
-sigma_frac = 0.05  # 5% fractional error
+# sigma_frac = 0.05  # 5% fractional error for debugging
 
 def log_prior(theta):
     alpha, B14, Mdot5, Tms = theta
-    if (0.04 < alpha < 0.06 and
+    if (0.01 < alpha < 0.1 and
         1.0 < B14 < 2.0 and            
         -5 < Mdot5 < 5 and        
         # 0.0000001 < Mdot5 < 10000 and        
